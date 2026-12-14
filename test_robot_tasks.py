@@ -1,4 +1,3 @@
-# AI-assisted code (Claude, Anthropic) - see AI_DISCLOSURE.md
 """Run from the repo root:  python tests/test_robot_tasks.py   (or: pytest)"""
 import sys; sys.path.insert(0, "src")
 import copy, pandas as pd
