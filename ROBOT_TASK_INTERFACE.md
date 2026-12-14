@@ -9,4 +9,4 @@
 
 **Use:** `build_schedule(...)`, `validate_schedule(doc)`, `to_messages(doc)` (generic publish/subscribe messages), `dump(doc, path)`. Tests: `python tests/test_robot_tasks.py`. Example: `examples/example_task_schedule_SYNTHETIC.json` (synthetic climate, not Bangladesh data).
 
-AI-assisted code (Claude, Anthropic): see AI_DISCLOSURE.md.
+
