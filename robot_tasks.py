@@ -1,4 +1,3 @@
-# AI-assisted code (Claude, Anthropic) - see AI_DISCLOSURE.md
 """Robot-ready task schedule export for RotaShift (advisory output; a human approves before any actuation).
 
 Turns the top-ranked rotation plan into a machine-readable, provenance-labelled schedule that any ground robot,
