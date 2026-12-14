@@ -1,0 +1,692 @@
+{
+  "schema": "rotashift-tasks/1.0",
+  "advisory_only": true,
+  "human_approval_required": true,
+  "dry_run": true,
+  "not_for_field_use": true,
+  "provenance": {
+    "site_id": "example_site",
+    "climate_source": "SYNTHETIC test climatology (not Bangladesh data)",
+    "synthetic_inputs": true,
+    "soil_fertility_class": "Medium",
+    "scenario": {
+      "warming_c": 0.0,
+      "rainfall_factor": 1.0
+    },
+    "plan": [
+      "Potato",
+      "Mungbean",
+      "Soybean"
+    ]
+  },
+  "actuation_profile": {
+    "plot_area_m2": 100.0,
+    "event_interval_days": 7,
+    "max_event_mm": 25.0
+  },
+  "seasons": [
+    {
+      "slot": "rabi",
+      "crop": "Potato",
+      "window": {
+        "start": "2026-11-01",
+        "end": "2027-02-28"
+      },
+      "irrigation_need_mm": 132.0,
+      "drought_rating": "High",
+      "tasks": [
+        {
+          "type": "season_window",
+          "crop": "Potato",
+          "earliest": "2026-11-01",
+          "latest": "2027-02-28",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "irrigation",
+          "date": "2026-11-11",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "irrigation",
+          "date": "2026-12-01",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "irrigation",
+          "date": "2026-12-21",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "irrigation",
+          "date": "2027-01-10",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "irrigation",
+          "date": "2027-01-30",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "irrigation",
+          "date": "2027-02-19",
+          "depth_mm": 22.0,
+          "volume_l": 2200.0,
+          "exceeds_max_event_mm": false,
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "nutrient_reference",
+          "unit": "kg nutrient/ha",
+          "values": {
+            "N": "46-90",
+            "P": "11-20",
+            "K": "46-90",
+            "S": "6-10",
+            "Mg": "0-5",
+            "Zn": "0-2.0",
+            "B": "0-0.8",
+            "Mo": "not listed",
+            "Organic_t_ha": "3"
+          },
+          "yield_goal": "30.0 ± 3.0 t/ha",
+          "source": "BARC FRG-2024 (reference range, not a prescription)",
+          "autonomy": "advisory_only"
+        },
+        {
+          "type": "calibration_check",
+          "date": "2026-11-01",
+          "purpose": "check in-situ sensors before use as ground truth",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-11-01",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-11-08",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-11-15",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-11-22",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-11-29",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-12-06",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-12-13",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-12-20",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2026-12-27",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-01-03",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-01-10",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-01-17",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-01-24",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-01-31",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-02-07",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-02-14",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-02-21",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-02-28",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        }
+      ]
+    },
+    {
+      "slot": "kharif1",
+      "crop": "Mungbean",
+      "window": {
+        "start": "2027-03-01",
+        "end": "2027-06-30"
+      },
+      "irrigation_need_mm": 0.0,
+      "drought_rating": "High",
+      "tasks": [
+        {
+          "type": "season_window",
+          "crop": "Mungbean",
+          "earliest": "2027-03-01",
+          "latest": "2027-06-30",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "nutrient_reference",
+          "unit": "kg nutrient/ha",
+          "values": {
+            "N": "7-12",
+            "P": "6-10",
+            "K": "9-16",
+            "S": "5-8",
+            "Mg": "not listed",
+            "Zn": "0.0-1.0",
+            "B": "0-0.4",
+            "Mo": "0-0.4",
+            "Organic_t_ha": "not listed"
+          },
+          "yield_goal": "2.0 ± 0.2 t/ha",
+          "source": "BARC FRG-2024 (reference range, not a prescription)",
+          "autonomy": "advisory_only"
+        },
+        {
+          "type": "calibration_check",
+          "date": "2027-03-01",
+          "purpose": "check in-situ sensors before use as ground truth",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-03-01",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-03-08",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-03-15",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-03-22",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-03-29",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-04-05",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-04-12",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-04-19",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-04-26",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-05-03",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-05-10",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-05-17",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-05-24",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-05-31",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-06-07",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-06-14",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-06-21",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-06-28",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        }
+      ]
+    },
+    {
+      "slot": "kharif2",
+      "crop": "Soybean",
+      "window": {
+        "start": "2027-07-01",
+        "end": "2027-10-31"
+      },
+      "irrigation_need_mm": 0.0,
+      "drought_rating": "High",
+      "tasks": [
+        {
+          "type": "season_window",
+          "crop": "Soybean",
+          "earliest": "2027-07-01",
+          "latest": "2027-10-31",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "nutrient_reference",
+          "unit": "kg nutrient/ha",
+          "values": {
+            "N": "10-18",
+            "P": "13-24",
+            "K": "21-40",
+            "S": "8-14",
+            "Mg": "not listed",
+            "Zn": "0-1.0",
+            "B": "0.0-0.5",
+            "Mo": "0-0.2",
+            "Organic_t_ha": "2"
+          },
+          "yield_goal": "2.0 ± 0.2 t/ha",
+          "source": "BARC FRG-2024 (reference range, not a prescription)",
+          "autonomy": "advisory_only"
+        },
+        {
+          "type": "calibration_check",
+          "date": "2027-07-01",
+          "purpose": "check in-situ sensors before use as ground truth",
+          "autonomy": "human_decision"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-07-01",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-07-08",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-07-15",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-07-22",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-07-29",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-08-05",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-08-12",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-08-19",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-08-26",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "optical satellite composites unavailable in these months in the study data",
+          "priority": "high",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-09-02",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-09-09",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-09-16",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-09-23",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-09-30",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-10-07",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-10-14",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-10-21",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        },
+        {
+          "type": "imaging_pass",
+          "date": "2027-10-28",
+          "platform": "ground_robot_or_uav",
+          "purpose": "vegetation and soil-surface imaging",
+          "reason": "routine monitoring",
+          "priority": "normal",
+          "autonomy": "robot_capable_after_approval"
+        }
+      ]
+    }
+  ]
+}
